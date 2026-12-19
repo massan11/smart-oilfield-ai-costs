@@ -15,6 +15,8 @@ Public discussions of "smart oilfields" often emphasize headline value projectio
 
 ## Snapshot of Key Evidence
 
+![Disclosed Digital Oilfield & AI Commitments vs. Reported Value Benchmarks](assets/disclosed-commitments-vs-value.png)
+
 | Metric / Observation | Disclosed Figure | Scope & Basis | Primary Reference |
 | :--- | :--- | :--- | :--- |
 | Upstream well digitalization (EPC retrofit) | Up to **$920M** (AED 3.38B) | >2,000 onshore wells; completion by 2027 | ADNOC / Jereh (Nov 2024) |
@@ -46,6 +48,8 @@ Hard commitments, multi-year contracts, and infrastructure outlays reported by u
 
 ### Derived Unit-Cost Illustration (Scope-Dependent)
 
+![Derived Per-Well Digitalization Cost by Scope](assets/per-well-cost-scope.png)
+
 Simple arithmetic on the two well-level deployments above illustrates why "per-well digitalization cost" cannot be quoted as a single flat number — physical scope drives an order-of-magnitude gap:
 
 - **Surface IIoT monitoring only (Oil India):** `~$2.5M / 77 wells ≈ $32,500 per well` (sensors, gateways, solar power, and cloud telemetry; no autonomous well-operating EPC retrofit).
@@ -58,6 +62,10 @@ These figures are derived from headline totals divided by reported well counts a
 ## B. Industry-Wide Cost Estimates, Market Spending & Structural Barriers
 
 Institutional analyses addressing recurring implementation costs, capital intensity of AI infrastructure, legacy data readiness, and overall sector expenditure.
+
+![Upstream AI Economics: High Ongoing Costs & Extreme Value Concentration](assets/mckinsey-upstream-ai-economics.png)
+
+![Macro Infrastructure Context: AI Capital & Energy Intensity](assets/macro-ai-capex-and-power.png)
 
 | Date | Publisher | Title & Key Cost / Barrier Finding | Source (Tier) |
 | :--- | :--- | :--- | :--- |
@@ -85,6 +93,8 @@ To maintain objectivity, this section tracks operator-disclosed savings and inde
 
 ## Structural Cost Taxonomy: Why Digital Oilfields Are Inherently Expensive
 
+![The Six-Layer Cost Stack of a Smart Oilfield](assets/smart-oilfield-cost-stack.png)
+
 Synthesizing the sources above, oilfield digitalization and AI incur distinct, compounding cost layers rather than a one-time software purchase:
 
 1. **Field Hardware & EPC Retrofits** — explosion-proof sensors, gauges, actuators, solar power kits, cabling, and installation labor on remote onshore or offshore assets (e.g., Oil India's 482 devices; ADNOC's >2,000-well EPC program).
@@ -98,6 +108,8 @@ Synthesizing the sources above, oilfield digitalization and AI incur distinct, c
 
 ## Repository Files & Source Audit
 
+- [`assets/`](assets/) — Five publication-grade PNG charts & conceptual diagrams (embedded above).
+- [`scripts/generate_charts.py`](scripts/generate_charts.py) — Reproducible Python/Matplotlib script generating all visuals directly from the repository's verified figures.
 - [`data/sources.csv`](data/sources.csv) — Structured, machine-readable index of all included sources, dates, scopes, financial disclosures, and clean URLs.
 - [`docs/source-audit.md`](docs/source-audit.md) — Transparent review log of the initial 10 submitted URLs (tracking cleanup, kept vs. excluded/replaced entries, and quality criteria).
 
